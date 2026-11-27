@@ -6,6 +6,10 @@ Dibangun dengan Remotion 4 (React → MP4), narasi voice-over ElevenLabs v4, mus
 - Durasi 3:00,00 · 1920×1080 · 30 fps · H.264 + AAC
 - Struktur mengikuti storyboard panitia: 0:00 pembuka · 0:10 masalah · 0:30 produk · 0:50 demo · 2:40 hasil · 2:55 penutup
 
+## Hasil
+
+`deliverables/ngolab-get-aisindo-2026.mp4` — 1920×1080, 30 fps, 3:00,00, H.264 + AAC, 29 MB.
+
 ## Struktur
 
 ```
@@ -26,6 +30,7 @@ tools/
   make_music.py      sintesis musik latar 180 detik
   build_audio.sh     membangun ulang public/audio/mix.wav
   capture_admin.py   penangkap 8 layar modul pengelola
+deliverables/        MP4 final siap unggah
 STYLE.md             acuan gaya motion graphics + pemetaan prinsip
 SHOTLIST.md          daftar rekaman yang dibutuhkan
 ```
