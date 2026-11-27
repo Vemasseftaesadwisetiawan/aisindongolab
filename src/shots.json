@@ -1,0 +1,18 @@
+{
+  "available": [
+    "a02-kds",
+    "a05-stok",
+    "k02-katalog",
+    "k03b-detail",
+    "k04-checkout",
+    "k05-pesanan",
+    "k06-bukti",
+    "k07-sukses",
+    "k07b-struk",
+    "p01-katalog",
+    "p02-checkout",
+    "p03-struk",
+    "p04-home",
+    "p05-siap"
+  ]
+}
